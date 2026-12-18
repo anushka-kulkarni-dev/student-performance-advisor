@@ -2,3 +2,136 @@
 
 /* Saved record actions and edit/view dialog */
 .record-actions{display:flex;gap:6px;white-space:nowrap}.record-action{border:1px solid #a78bfa35;background:#a78bfa10;color:#c6b6ff;border-radius:6px;padding:6px 8px;font-size:10px}.record-action:hover{background:#a78bfa20;color:#fff}.record-action.danger{border-color:#ff8ec933;background:#ff8ec90c;color:#ffa0d5}.record-modal{display:none;position:fixed;inset:0;z-index:50;background:#050711c9;backdrop-filter:blur(8px);padding:24px;overflow:auto;align-items:center;justify-content:center}.record-modal.show{display:flex}.record-modal-card{position:relative;width:min(650px,100%);max-height:calc(100vh - 48px);overflow:auto;padding:28px;border:1px solid #a78bfa3d;border-radius:16px;background:#111426;box-shadow:0 25px 90px #0009}.record-modal-card h2{font:600 25px var(--display);margin:10px 0}.modal-close{position:absolute;right:17px;top:15px;border:1px solid #ffffff18;border-radius:8px;background:#ffffff08;color:#e5e8fb;width:32px;height:32px;font-size:20px}.modal-hint{font-size:11px;color:#929bb8;line-height:1.6}.record-modal-card form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.record-modal-card form>label{font-size:10px}.record-modal-card input{width:100%;display:block;margin-top:7px;padding:10px 11px;color:#f3f4ff;background:#0b0e1a;border:1px solid #ffffff17;border-radius:8px;outline:0}.record-modal-card input[readonly]{color:#c3c9df;background:#ffffff05}.modal-subjects{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px}.modal-subjects>strong{display:block;font-size:11px;margin-bottom:12px}.modal-mark-row{display:grid;grid-template-columns:1fr 130px 28px;gap:10px;align-items:end;margin-bottom:10px}.modal-mark-row label{min-width:0}.modal-remove{height:34px}.modal-footer{grid-column:1/-1;display:flex;justify-content:flex-end;gap:8px;padding-top:8px}.modal-footer .primary-button{margin:0}.modal-footer .record-action{padding:10px 15px}@media(max-width:600px){.record-modal{padding:10px}.record-modal-card{padding:22px 16px}.record-modal-card form{grid-template-columns:1fr}.modal-subjects,.modal-footer{grid-column:1}.modal-mark-row{grid-template-columns:minmax(0,1fr) 100px 28px}.record-actions{flex-wrap:wrap}}
+/* Authentication screen */
+[hidden] {
+  display: none !important;
+}
+
+.auth-screen {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-card {
+  width: min(440px, 100%);
+  padding: 34px;
+  border: 1px solid #a78bfa38;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #151a2e, #101321);
+  box-shadow: 0 25px 90px #0008;
+}
+
+.auth-brand {
+  margin: 0 0 36px;
+  padding: 0;
+}
+
+.auth-card > .eyebrow {
+  margin-bottom: 12px;
+  color: #b7a5ff;
+}
+
+.auth-card h1 {
+  font: 600 34px/1.1 var(--display);
+  letter-spacing: -1px;
+  margin: 0 0 10px;
+}
+
+.auth-card > p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #929ab7;
+  margin: 0 0 22px;
+}
+
+.auth-card form {
+  display: grid;
+  gap: 17px;
+}
+
+.auth-card label {
+  font-size: 10px;
+}
+
+.auth-card input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  color: #f3f4ff;
+  background: #0b0e1a;
+  border: 1px solid #ffffff18;
+  border-radius: 8px;
+  outline: 0;
+}
+
+.auth-card input:focus {
+  border-color: #a78bfa8a;
+  box-shadow: 0 0 0 3px #a78bfa0b;
+}
+
+.auth-card .full-button {
+  margin-top: 5px;
+}
+
+.auth-switch {
+  font-size: 10px;
+  color: #929ab7;
+  text-align: center;
+  margin: 0;
+}
+
+.auth-switch button {
+  border: 0;
+  background: none;
+  color: #b9a5ff;
+  padding: 0;
+  font-size: 10px;
+}
+
+.auth-switch button:hover {
+  color: white;
+}
+
+.auth-message {
+  display: none;
+  padding: 10px 12px;
+  margin: 0 0 14px;
+  border: 1px solid #ff8ec944;
+  border-radius: 8px;
+  background: #ff8ec90d;
+  color: #ffb0d8;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.auth-message.show {
+  display: block;
+}
+
+body.authenticated .auth-screen {
+  display: none;
+}
+
+body.authenticated .app-shell {
+  display: flex;
+}
+
+body:not(.authenticated) .app-shell {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-card h1 {
+    font-size: 29px;
+  }
+}
