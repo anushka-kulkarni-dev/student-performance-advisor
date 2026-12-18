@@ -1,0 +1,73 @@
+[
+  {
+    "id": "R1",
+    "name": "Attendance alert",
+    "condition": {
+      "type": "attendance_below",
+      "value": 75
+    },
+    "reason": "Attendance is below the example 75% threshold.",
+    "recommendation": "Review attendance requirements and plan to attend classes consistently."
+  },
+  {
+    "id": "R2",
+    "name": "Low study time",
+    "condition": {
+      "type": "study_hours_below",
+      "value": 2
+    },
+    "reason": "Reported daily study time is below 2 hours.",
+    "recommendation": "Try a realistic, consistent daily study block and increase it gradually if possible."
+  },
+  {
+    "id": "R3",
+    "name": "Assignment completion alert",
+    "condition": {
+      "type": "assignment_below",
+      "value": 80
+    },
+    "reason": "Fewer than 80% of assignments are marked complete.",
+    "recommendation": "List pending assignments and complete them by priority and deadline."
+  },
+  {
+    "id": "R4",
+    "name": "Low average marks",
+    "condition": {
+      "type": "average_below",
+      "value": 50
+    },
+    "reason": "Average marks are below 50%.",
+    "recommendation": "Break difficult topics into smaller units and ask a teacher or peer for help where needed."
+  },
+  {
+    "id": "R5",
+    "name": "Weak subject detected",
+    "condition": {
+      "type": "subject_below",
+      "value": 40
+    },
+    "reason": "At least one subject has marks below 40/100.",
+    "recommendation": "Schedule focused revision and practice for subjects below 40 marks."
+  },
+  {
+    "id": "R6",
+    "name": "Strong subject detected",
+    "condition": {
+      "type": "subject_at_least",
+      "value": 75
+    },
+    "reason": "At least one subject has marks of 75/100 or higher.",
+    "recommendation": "Use strong subjects as confidence-builders while keeping regular revision time for all subjects."
+  },
+  {
+    "id": "R7",
+    "name": "Strong overall performance",
+    "condition": {
+      "type": "combined_good",
+      "average": 75,
+      "attendance": 85
+    },
+    "reason": "Average marks are at least 75% and attendance is at least 85%.",
+    "recommendation": "Maintain your current habits and use mock tests to identify small areas for improvement."
+  }
+]
