@@ -9,6 +9,55 @@
 </head>
 <body>
 <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><canvas id="particles"></canvas>
+ 
+<section id="auth-screen" class="auth-screen">
+  <div class="auth-card">
+    <a class="brand auth-brand" href="#">
+      <span class="brand-mark">✳</span>
+      <span>NEURA<small>STUDENT INTELLIGENCE</small></span>
+    </a>
+
+    <div class="eyebrow">YOUR ACADEMIC WORKSPACE</div>
+    <h1 id="auth-title">Welcome back.</h1>
+    <p id="auth-description">Sign in to access your student performance dashboard.</p>
+
+    <div id="auth-message" class="auth-message" role="alert"></div>
+
+    <form id="login-form">
+      <label>Email address
+        <input id="login-email" type="email" required placeholder="you@example.com">
+      </label>
+      <label>Password
+        <input id="login-password" type="password" required placeholder="Enter your password">
+      </label>
+      <button class="primary-button full-button" type="submit">Sign in <span>↗</span></button>
+      <p class="auth-switch">New to Neura? <button type="button" id="show-signup">Create an account</button></p>
+    </form>
+
+    <form id="signup-form" hidden>
+      <label>Full name
+        <input id="signup-name" type="text" required placeholder="Your name">
+      </label>
+      <label>Email address
+        <input id="signup-email" type="email" required placeholder="you@example.com">
+      </label>
+      <label>Password
+        <input id="signup-password" type="password" required minlength="8" placeholder="At least 8 characters">
+      </label>
+      <button class="primary-button full-button" type="submit">Create account <span>↗</span></button>
+      <p class="auth-switch">Already registered? <button type="button" id="show-login">Sign in</button></p>
+    </form>
+
+    <form id="verify-form" hidden>
+      <label>Email verification code
+        <input id="verify-code" type="text" inputmode="numeric" autocomplete="one-time-code" required placeholder="Enter the code from your email">
+      </label>
+      <button class="primary-button full-button" type="submit">Verify email <span>↗</span></button>
+      <p class="auth-switch"><button type="button" id="resend-code">Resend verification code</button></p>
+    </form>
+  </div>
+</section>
+
 <div class="app-shell">
 <aside class="sidebar">
  <a class="brand" href="#dashboard"><span class="brand-mark">✳</span><span>NEURA<small>STUDENT INTELLIGENCE</small></span></a>
@@ -35,5 +84,5 @@
  <section class="page" id="page-records"><div class="page-title reveal"><div class="eyebrow">YOUR LOCAL DATA</div><h1>Student <span>records.</span></h1><p>Review previously saved student analyses from this workspace.</p></div><div class="panel table-panel records-panel" id="all-records"><div class="empty-state">Loading records…</div></div></section>
  <section class="page" id="page-planner"><div class="page-title reveal"><div class="eyebrow">BUILD BETTER HABITS</div><h1>Study <span>planner.</span></h1><p>Create a practical weekly routine based on the subjects you want to improve.</p></div><div class="planner-layout"><form class="panel planner-form" id="planner-form"><h3>Plan your week</h3><label>Subjects <small>Separate subjects with commas</small><textarea id="planner-subjects" rows="4">Mathematics, Programming, Database Systems, Operating Systems</textarea></label><label>Study session length <b id="minutes-value">40 min</b><input id="minutes" type="range" min="20" max="120" step="10" value="40"></label><button class="primary-button full-button" type="submit">Generate weekly plan <span>↗</span></button></form><div class="panel planner-output" id="planner-output"><div class="empty-state">Your weekly plan will appear here.</div></div></div></section>
  <footer class="footer"><span><span class="footer-mark">✳</span> NEURA <small>STUDENT INTELLIGENCE</small></span><span>Designed for clearer academic decisions <i>·</i> Local demo</span></footer>
-</main></div><div id="toast" class="toast"></div><script src="/static/app.js"></script>
+</main></div><div id="toast" class="toast"></div><script type="module" src="/static/app.js"></script>
 </body></html>
